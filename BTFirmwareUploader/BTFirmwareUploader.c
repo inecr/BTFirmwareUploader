@@ -2,8 +2,8 @@
 //  BTFirmwareUploader.c
 //  BTFirmwareUploader
 //
-//  Created by EMlyDinEsH on 8/15/16.
-//  Copyright © 2016 EMlyDinEsH. All rights reserved.
+//  Created by inecr.
+//  Copyright © 2016 EMlyDinEsH, Copyright (c) 2026 inecr. All rights reserved.
 //
 
 #include <mach/mach_types.h>

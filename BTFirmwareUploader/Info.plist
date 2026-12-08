@@ -21,19 +21,19 @@
 	<key>CFBundleVersion</key>
 	<string>${CURRENT_PROJECT_VERSION}</string>
 	<key>NSHumanReadableCopyright</key>
-	<string>COPYRIGHT_STRING</string>
+	<string>Copyright © 2012-2016 EMlyDinEsH, Copyright (c) 2026 inecr. All rights reserved.</string>
 	<key>IOKitPersonalities</key>
 	<dict>
-		<key>Atheros-AR3011-0215 -0930</key>
+		<key>Atheros-AR3011-0215-0930</key>
 		<dict>
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<false/>
 			<key>Windows fw</key>
@@ -48,11 +48,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Pipe OUT</key>
 			<integer>0</integer>
 			<key>Use Linux fw</key>
@@ -69,11 +69,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Pipe OUT</key>
 			<integer>0</integer>
 			<key>Use Linux fw</key>
@@ -90,11 +90,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<false/>
 			<key>Windows fw</key>
@@ -109,11 +109,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<false/>
 			<key>Windows fw</key>
@@ -128,11 +128,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>Windows fw</key>
@@ -142,16 +142,16 @@
 			<key>idVendor</key>
 			<integer>1226</integer>
 		</dict>
-		<key>Atheros-AR3011-311d-03f0 </key>
+		<key>Atheros-AR3011-311d-03f0</key>
 		<dict>
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<false/>
 			<key>Windows fw</key>
@@ -166,11 +166,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<false/>
 			<key>Windows fw</key>
@@ -185,11 +185,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<false/>
 			<key>Windows fw</key>
@@ -204,11 +204,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>Windows fw</key>
@@ -223,11 +223,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>Windows fw</key>
@@ -242,11 +242,11 @@
 			<key>BTController</key>
 			<string>AR3011</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<false/>
 			<key>Windows fw</key>
@@ -261,11 +261,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -278,11 +278,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -295,11 +295,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -312,11 +312,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<false/>
 			<key>idProduct</key>
@@ -329,11 +329,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -346,11 +346,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -363,11 +363,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -380,11 +380,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -397,11 +397,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -414,11 +414,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -431,11 +431,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -448,11 +448,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -465,11 +465,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -482,11 +482,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.BTFirmwareUploader</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>IOUSBHostDevice</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -499,11 +499,11 @@
 			<key>BTController</key>
 			<string>AR3012</string>
 			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.BTFirmwareUploader</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>IOClass</key>
 			<string>BTFirmwareUploader</string>
 			<key>IOProviderClass</key>
-			<string>IOUSBHostDevice</string>
+			<string>IOUSBDevice</string>
 			<key>Use Linux fw</key>
 			<true/>
 			<key>idProduct</key>
@@ -511,646 +511,17 @@
 			<key>idVendor</key>
 			<integer>2821</integer>
 		</dict>
-		<key>BCM-4313-e032-0489</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>57394</integer>
-			<key>idVendor</key>
-			<integer>1161</integer>
-		</dict>
-		<key>BCM-AZWave-4352-3418-13d3</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>13336</integer>
-			<key>idVendor</key>
-			<integer>5075</integer>
-		</dict>
-		<key>BCM-AZWave-4352-3435-13d3</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>13365</integer>
-			<key>idVendor</key>
-			<integer>5075</integer>
-		</dict>
-		<key>BCM-AZWave-4352-3456-13d3</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>13398</integer>
-			<key>idVendor</key>
-			<integer>5075</integer>
-		</dict>
-		<key>BCM-AZWave-4352HMB-3404-13d3</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>13316</integer>
-			<key>idVendor</key>
-			<integer>5075</integer>
-		</dict>
-		<key>BCM-AZWave-4360-180a-0b05</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>6154</integer>
-			<key>idVendor</key>
-			<integer>2821</integer>
-		</dict>
-		<key>BCM-AZWave-4360-2-3413-13d3</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>13331</integer>
-			<key>idVendor</key>
-			<integer>5075</integer>
-		</dict>
-		<key>BCM-Acer-LiteOn-4352-200f-0c4a</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8207</integer>
-			<key>idVendor</key>
-			<integer>1226</integer>
-		</dict>
-		<key>BCM-Asus-4352-17cf-b05 </key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>6095</integer>
-			<key>idVendor</key>
-			<integer>2821</integer>
-		</dict>
-		<key>BCM-Asus-BT400-17cb-0b05</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMSTDAL</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>6091</integer>
-			<key>idVendor</key>
-			<integer>2821</integer>
-		</dict>
-		<key>BCM-Belkin-USB-065a-050d</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMSTDAL</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>1626</integer>
-			<key>idVendor</key>
-			<integer>1293</integer>
-		</dict>
-		<key>BCM-Dell-AW-4352-3411-13d3</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>13329</integer>
-			<key>idVendor</key>
-			<integer>5075</integer>
-		</dict>
-		<key>BCM-Dell-DW1550-8143-413c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>33091</integer>
-			<key>idVendor</key>
-			<integer>16700</integer>
-		</dict>
-		<key>BCM-Dell-DW380-8197-413c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMSTDAL</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>33175</integer>
-			<key>idVendor</key>
-			<integer>16700</integer>
-		</dict>
-		<key>BCM-Dell-DW1560-ngff-216f-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8559</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-Dongles-USB-21e8-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMSTDAL</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8680</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-Generic-4352z-21fd-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8701</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-HP-4352-21fb-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8699</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-HP-4352z-ngff-216b-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8555</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-HP-EliteNB-21e1-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMSTDAL</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8673</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-Lenovo-ThinkPadNB-21e6-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMSTDAL</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8678</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-Lenovo-4352-ngff-e07a-0489</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>57466</integer>
-			<key>idVendor</key>
-			<integer>1161</integer>
-		</dict>
-		<key>BCM-LiteOn-4352-200b-0c4a</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8203</integer>
-			<key>idVendor</key>
-			<integer>1226</integer>
-		</dict>
-		<key>BCM-LiteOn-4352-200c-0c4a</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8202</integer>
-			<key>idVendor</key>
-			<integer>1226</integer>
-		</dict>
-		<key>BCM-LiteOn-4352-200c-0c4a </key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8204</integer>
-			<key>idVendor</key>
-			<integer>1226</integer>
-		</dict>
-		<key>BCM-Some-4352-21de-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8670</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-Zebra-4352-6417-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>25623</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-Toshiba-4352-0221-0930</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>545</integer>
-			<key>idVendor</key>
-			<integer>2352</integer>
-		</dict>
-		<key>BCM-Toshiba-4352-ngff-0223-0930</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>547</integer>
-			<key>idVendor</key>
-			<integer>2352</integer>
-		</dict>
-		<key>BCM-Lenovo-43162-ngff-e079-0489</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>57465</integer>
-			<key>idVendor</key>
-			<integer>1161</integer>
-		</dict>
-		<key>BCM-Lenovo-43602-ngff-e0a1-0489</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>57505</integer>
-			<key>idVendor</key>
-			<integer>1161</integer>
-		</dict>
-		<key>BCM-HP-43162-ngff-216e-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8558</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
-		<key>BCM-Unknown-22be-0a5c</key>
-		<dict>
-			<key>BTController</key>
-			<string>BCMCOMBO</string>
-			<key>CFBundleIdentifier</key>
-			<string>org.emlydinesh.driver.${PRODUCT_NAME:rfc1034identifier}</string>
-			<key>DeviceSpecificFw</key>
-			<true/>
-			<key>IOClass</key>
-			<string>BTFirmwareUploader</string>
-			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
-			<key>AbortOnFwUpdFail</key>
-			<true/>
-			<key>idProduct</key>
-			<integer>8894</integer>
-			<key>idVendor</key>
-			<integer>2652</integer>
-		</dict>
 	</dict>
 	<key>OSBundleLibraries</key>
 	<dict>
-		<key>USB_FAMILY</key>
-		<string>USB_FAMILY_VER</string>
+		<key>com.apple.iokit.IOUSBFamily</key>
+		<string>4.0.0</string>
 		<key>com.apple.kpi.iokit</key>
-		<string>OSX_FAMILY_VER</string>
+		<string>13.0.0</string>
 		<key>com.apple.kpi.libkern</key>
-		<string>OSX_FAMILY_VER</string>
+		<string>13.0.0</string>
 		<key>com.apple.kpi.mach</key>
-		<string>OSX_FAMILY_VER</string>
-		<key>com.apple.kpi.bsd</key>
-		<string>OSX_FAMILY_VER</string>
+		<string>13.0.0</string>
 	</dict>
 	<key>OSBundleRequired</key>
 	<string>Root</string>

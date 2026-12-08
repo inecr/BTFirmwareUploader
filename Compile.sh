@@ -1,0 +1,1 @@
+xcodebuild -project BTFirmwareUploader.xcodeproj -alltargets -configuration Release clean build

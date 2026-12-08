@@ -1,0 +1,40 @@
+TBluetoothDevQAtherosInjector
+v5
+r1
+cCheck dependencies
+cProcessInfoPlistFile /Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext/Contents/Info.plist BluetoothDevQAtherosInjector/Info.plist
+cTouch /Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext
+
+N/Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext
+t2
+s0
+
+N/Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext/Contents/Info.plist
+t2
+s0
+
+NBluetoothDevQAtherosInjector/Info.plist
+c000000006B17E0B70000000000003B02
+t1796726967
+s15106
+
+CCheck dependencies
+r0
+lSLF05#21%IDEActivityLogSection1@2#32"com.apple.dt.IDE.BuildLogSection18"Check dependenciesf2959af30c64c841^c591b1f30c64c841^---0#1#0#--18"Check dependencies36"DE172566-2F95-4C45-A829-1DDD710971B8-
+
+CProcessInfoPlistFile /Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext/Contents/Info.plist BluetoothDevQAtherosInjector/Info.plist
+s818420199.393767
+e818420199.517785
+r1
+xProcessInfoPlistFile
+x/Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext/Contents/Info.plist
+xBluetoothDevQAtherosInjector/Info.plist
+lSLF05#21%IDEActivityLogSection1@2#32"com.apple.dt.IDE.BuildLogSection47"Process BluetoothDevQAtherosInjector/Info.plist3771b2f30c64c841^ae46c2f30c64c841^---0#0#0#-19%DVTDocumentLocation2@103"file://localhost/Volumes/Users/paped/Desktop/BTFirmwareUploader/BluetoothDevQAtherosInjector/Info.plist0000000000000000^410"ProcessInfoPlistFile build/Release/BluetoothDevQAtherosInjector.kext/Contents/Info.plist BluetoothDevQAtherosInjector/Info.plist    cd /Volumes/Users/paped/Desktop/BTFirmwareUploader    builtin-infoPlistUtility BluetoothDevQAtherosInjector/Info.plist -expandbuildsettings -platform macosx -o /Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext/Contents/Info.plist36"916DAB5B-A5D6-434F-B2A6-D4E6505F934A-
+
+CTouch /Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext
+s818420199.518045
+e818420199.563208
+r1
+xTouch
+x/Volumes/Users/paped/Desktop/BTFirmwareUploader/build/Release/BluetoothDevQAtherosInjector.kext
+

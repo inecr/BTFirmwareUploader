@@ -27,7 +27,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -45,7 +45,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -63,7 +63,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -81,7 +81,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -99,7 +99,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -117,7 +117,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -135,7 +135,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -153,7 +153,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -171,7 +171,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -189,7 +189,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -207,7 +207,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -225,7 +225,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -243,7 +243,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -261,7 +261,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -279,7 +279,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -297,7 +297,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -315,7 +315,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -333,7 +333,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -351,7 +351,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -369,7 +369,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -387,7 +387,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -405,7 +405,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -423,7 +423,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -441,7 +441,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -459,7 +459,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -477,7 +477,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -495,7 +495,7 @@
 			<key>IOClass</key>
 			<string>AppleUSBMergeNub</string>
 			<key>IOProviderClass</key>
-			<string>USB_PROVIDER</string>
+			<string>IOUSBDevice</string>
 			<key>IOProviderMergeProperties</key>
 			<dict>
 				<key>USB Product Name</key>
@@ -508,7 +508,7 @@
 		</dict>
 	</dict>
 	<key>NSHumanReadableCopyright</key>
-	<string>COPYRIGHT_STRING</string>
+	<string>Copyright © 2012-2016 EMlyDinEsH, Copyright (c) 2026 inecr. All rights reserved.</string>
 	<key>OSBundleRequired</key>
 	<string>Safe Boot</string>
 </dict>
