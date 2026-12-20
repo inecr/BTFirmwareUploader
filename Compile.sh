@@ -1,1 +1,1 @@
-xcodebuild -project BTFirmwareUploader.xcodeproj -alltargets -configuration Release clean build
+xcodebuild -project BTFirmwareUploader.xcodeproj -target BTFirmwareUploader -configuration Release -sdk macosx10.8 clean build
